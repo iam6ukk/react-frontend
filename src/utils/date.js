@@ -9,7 +9,6 @@ export function parseServerDate(iso) {
 }
 
 export function formatDate(iso) {
-    // if (!iso) return '-';
-    if (!iso) return "없음";
+    if (!iso) return '-';
     return dateFormat.format(parseServerDate(iso));
 }
